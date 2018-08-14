@@ -7,6 +7,7 @@
 本文为阿里云IoT技术认证指导手册，包括AliOS Things认证、模组认证、设备认证指导手册，适用于申请阿里云IoT技术认证的合作伙伴
 
 ## 认证流程
+
 ![](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/resource/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
 
 详细流程参考如下：
