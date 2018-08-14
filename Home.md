@@ -8,7 +8,7 @@
 
 ## 认证流程
 
-![](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/resource/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
+![呜呜呜呜](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/resource/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
 
 详细流程参考如下：
 * [AliOS Things认证指导手册](Certification-Process.zh)
