@@ -38,13 +38,16 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 <a id="step4"></a>
 ### Step4. 样品邮寄 
 样品邮寄内容包括但不限于：
-1. 开发板 5 套（含电源、连接线各5套）
-2. 调试下载器 2 套（若需要）
-3. 天线和通信卡 5套（若需要）
-4. 通信模块 5套（若需要）
-5. 串口线 5 套（Micro USB/Mini USB/DB9 RS232）
-6. 杜邦线若干（若需要）
-7. 等
+|编号|项目|所需数量|说明|
+|:---:|:---:|:---:|:---|
+|1|开发板|3套|请在申请系统上传开发板驱动、使用手册等|
+|2|电源|3套|若需要|
+|3|串口线|3套|Micro USB/Mini USB/DB9 RS232|
+|4|调试下载器|2套|若需要|
+|5|通信模块|3套|若需要|
+|6|天线|3套|若需要|
+|7|通信卡|3套|若需要|
+|8|其它配件|3套|若需要|
 
 寄样前下载打印并完整填写[IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。邮寄地址如下：
 
@@ -75,4 +78,4 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 
 <a id="step6"></a>
 ### Step6. 颁发证书
-待所有认证测试项全部通过后，阿里云IoT会在[IoT认证测试服务平台](https://certification.aliyun.com)颁发线上的AliOS Things认证证书并邮件通知。
+待所有认证测试项全部通过后，阿里云IoT会在[IoT认证测试服务平台](https://certification.aliyun.com)颁发线上阿里云IoT技术认证证书并邮件通知。
