@@ -10,7 +10,7 @@
 * [Step7. 认证测试](#step7)
 * [Step8. 颁发证书](#step8)
 
-![](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/resource/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
+![](assets/process.png)
 
 <a id="step1"></a>
 ### Step1. 移植适配
