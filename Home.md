@@ -2,19 +2,18 @@
 
 * [适用范围](#适用范围)
 * [认证流程](#认证流程)
-* [芯片认证寄样](#芯片认证寄样)
-* [模组&设备认证寄样](#模组&设备认证寄样)
-    * [Wi-Fi/BLE](#wi-fi/ble)
-    * [2G/4G](#2g/4g)
-    * [LoRa](#lora)
-    * [NB-IoT](#nb-iot)
-* [FAQ](#faq)
 
 ## 适用范围
-本文为阿里云IoT芯片认证、模组认证和设备认证指导手册，适用于申请阿里云IoT技术认证的合作伙伴
+本文为阿里云IoT技术认证指导手册，包括AliOS Things认证、模组认证、设备认证指导手册，适用于申请阿里云IoT技术认证的合作伙伴
 
 ## 认证流程
-![](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
+![](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/resource/%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B.png)
+
+详细流程参考如下：
+* [AliOS Things认证指导手册]()
+* [模组认证指导手册]()
+* [设备认证指导手册]()
+
 按照以上流程完成移植适配并自测后，登[IoT测试认证服务](https://certification.aliyun.com)申请认证服务。
 > 1. 申请认证服务前需要申请**企业用户**权限，申请权限时请务必准确并详细填写相关信息，以便快速通过审核
 > 2. 申请项目时请完整填写详细信息，以便快速通过项目审核
