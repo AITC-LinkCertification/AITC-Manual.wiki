@@ -1,12 +1,20 @@
 ## 软件测试规范
 ### 检查OS版本
+![](assets/aos-7-1.png)
 ### 基础信息核对
+![](assets/aos-7-2.png)
 ### 一键配网模式
+![](assets/aos-7-3.png)
 ### 手机热点配网模式
+![](assets/aos-7-4.png)
 ### 零配发现模式
+![](assets/aos-7-5.png)
 ### 智能路由器配网模式
+![](assets/aos-7-6.png)
 ### 长时间数据通信稳定性
+![](assets/aos-7-7.png)
 ### 设备正常升级流程
+![](assets/aos-7-8.png)
 
 ### 设备支持密钥固化存储
 ![](assets/aos-5-09.png)
