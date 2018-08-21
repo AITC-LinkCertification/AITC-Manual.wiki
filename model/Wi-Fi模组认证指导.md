@@ -7,19 +7,19 @@
 |3|[Wi-Fi硬件测试结果记录表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)|供自测记录测试结果使用|
 
 ## 认证流程
-* [Step1. 文档阅读](#step1)
+* [Step1. 移植适配](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
 * [Step4. 样品邮寄](#step4)
 * [Step5. 认证测试](#step5)
 * [Step6. 颁发证书](#step6)
 
-![](assets/process-model.png)
+![](assets/process.png)
 
 <a id="step1"></a>
-### Step1. 文档阅读
-- 阅读模组认证流程，了解认证基本步骤和所需基本条件
-- 阅读认证规范，了解测试内容
+### Step1. 移植适配
+- 若使用AliOS Things且模组所使用的芯片已经通过认证，则无需移植适配
+- 若使用Link SDK，请参考[AliOS Things Linkkit](https://github.com/alibaba/AliOS-Things/wiki/AliOS-Things-Linkkit-Application.zh)
 
 <a id="step2"></a>
 ### Step2. 认证申请
