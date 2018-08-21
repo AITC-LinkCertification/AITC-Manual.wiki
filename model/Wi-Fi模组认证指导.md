@@ -7,24 +7,24 @@
 |3|[Wi-Fi硬件测试结果记录表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)|供自测记录测试结果使用|
 
 ## 认证流程
-* [Step1. 移植适配](#step1)
+* [Step1. 文档阅读](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
 * [Step4. 样品邮寄](#step4)
 * [Step5. 认证测试](#step5)
 * [Step6. 颁发证书](#step6)
 
-![](assets/process.png)
+![](assets/process-model.png)
 
 <a id="step1"></a>
-### Step1.  移植适配
-- 若模组基于AliOS Things已认证芯片，请向芯片原厂申请移植适配支持
-- 若模组基于Link SDK，请向阿里云IoT申请移植适配支持
+### Step1. 文档阅读
+- 阅读模组认证流程，了解认证基本步骤和所需基本条件
+- 阅读认证规范，了解测试内容
 
 <a id="step2"></a>
 ### Step2. 认证申请
 认证申请步骤如下：
-1. 访问 [IoT认证支撑系统](https://certification.aliyun.com)，并申请认证
+1. 访问 [IoT测试认证服务](https://certification.aliyun.com)，并申请认证
 2. 产品类型选择 **模组**
 3. 通信类型选择 **Wi-Fi**
 4. 技术方案根据实际情况选择 **基于AliOS Things/基于Link SDK/自有方案**
@@ -55,7 +55,7 @@
 |5|调试下载器|2套|若需要|
 |6|其它配件|4套|若需要|
 
-寄样前下载打印并完整填写[IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
+寄样前下载打印并完整填写[阿里云IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
 邮寄地址如下：
 
 ```

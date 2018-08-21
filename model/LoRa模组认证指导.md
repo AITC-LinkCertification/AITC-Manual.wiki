@@ -4,19 +4,19 @@
 |1|[LoRa硬件检测报告模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)|包括硬件测试涵盖范围及用例，详细描述测试步骤及限值要求|
 
 ## 认证流程
-* [Step1. 移植适配](#step1)
+* [Step1. 文档阅读](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
 * [Step4. 样品邮寄](#step4)
 * [Step5. 认证测试](#step5)
 * [Step6. 颁发证书](#step6)
 
-![](assets/process.png)
+![](assets/process-model.png)
 
 <a id="step1"></a>
-### Step1. 移植适配
-- 若模组基于AliOS Things已认证芯片，请向芯片原厂申请移植适配支持
-- 若模组基于Link SDK，请向阿里云IoT申请移植适配支持
+### Step1. 文档阅读
+- 阅读模组认证流程，了解认证基本步骤和所需基本条件
+- 阅读认证规范，了解测试内容
 
 <a id="step2"></a>
 ### Step2. 认证申请
