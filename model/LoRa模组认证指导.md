@@ -1,4 +1,9 @@
+## 认证规范
+|编号|参考文档|备注|
+|--|--|--|
+|1|[硬件检测报告模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)|包括硬件测试涵盖范围及用例，详细描述测试步骤及限值要求|
 
+## 认证流程
 * [Step1. 移植适配](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
@@ -15,7 +20,7 @@
 
 <a id="step2"></a>
 ### Step2. 认证申请
-访问 [IoT认证支撑系统](https://certification.aliyun.com)，并申请认证
+访问 [IoT测试认证服务](https://certification.aliyun.com)，并申请认证
 
 >1. 申请认证服务前需要申请**企业用户**权限，申请企业用户权限时请务必准确并详细填写相关信息，以便快速通过审核
 >2. 申请项目申请的详细信息，包括基本信息、产品信息和电子资料，为了提高认证效率，请确保所填信息及上传的资料的**完整性**和**准确性**
@@ -44,7 +49,7 @@
     |3|天线|2套|若需要|
     |4|串口线|2套|Micro USB/Mini USB/DB9 RS232|
     |5|其它配件|2套|若需要|
-3. 寄样前下载打印并完整填写[IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
+3. 寄样前下载打印并完整填写[阿里云IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
 邮寄地址如下：
     ```
     收件姓名：布莫
@@ -62,7 +67,7 @@
     收件地址：北京市海淀区学院路51号首享科技大厦三层
     联系方式：15201534102
     ```
-4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/LoRa%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E6%9D%BF.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)<br>[综测仪MFG模式参考文件](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/RWC5020A_MFG_Test_Solution_RAN1850001-rev3(1).pdf)
+4. 测试结果参考:<br>[测试记录模板]()<br>[测试结果模板]()<br>[综测仪MFG模式参考文件](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/RWC5020A_MFG_Test_Solution_RAN1850001-rev3(1).pdf)
 
 > **注意：**
 > 1. <a style="color:#ff0000">务必确保邮寄的硬件与自测的硬件相同</a>
