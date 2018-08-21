@@ -1,7 +1,7 @@
 ## 认证规范
 |编号|参考文档|备注|
 |--|--|--|
-|1|[硬件检测报告模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)|包括硬件测试涵盖范围及用例，详细描述测试步骤及限值要求|
+|1|[LoRa硬件检测报告模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)|包括硬件测试涵盖范围及用例，详细描述测试步骤及限值要求|
 
 ## 认证流程
 * [Step1. 移植适配](#step1)
