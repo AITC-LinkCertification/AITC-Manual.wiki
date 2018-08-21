@@ -75,7 +75,6 @@
     收件地址：广东省深圳市福田区深南大道1006号深圳国际创新中心G栋
     联系方式: 13554865211
     ```
-4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-Wi-Fi.pdf)
 
 > **注意：**
 > 1. <a style="color:#ff0000">务必确保邮寄的硬件与自测的硬件相同</a>
