@@ -56,7 +56,7 @@
 |6|调试下载器|2套|若需要|
 |7|其它配件|4套|若需要|
 
-寄样前下载打印并完整填写[IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
+寄样前下载打印并完整填写[阿里云IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。
 邮寄地址如下：
 
 ```
