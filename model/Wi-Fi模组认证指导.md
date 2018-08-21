@@ -1,6 +1,6 @@
 ## 认证规范
 
-|编号|规范|备注|
+|编号|参考文档|备注|
 |--|--|--|
 |1|[Wi-Fi软件测试规范](Wi-Fi模组自测规范)|包括场景测试和安全检查|
 |2|[Wi-Fi硬件检测报告模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-Wi-Fi.pd)|包括硬件测试涵盖范围及用例，详细描述测试步骤及限值要求|
