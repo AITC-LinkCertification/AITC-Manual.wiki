@@ -1,7 +1,7 @@
 # 阿里云IoT技术认证
 
 ## 适用范围
-本文适用于申请阿里云IoT技术认证的合作伙伴，用于指导AliOS Things认证、模组认证。
+本文适用于申请阿里云IoT技术认证的合作伙伴，用于指导AliOS Things认证、模组认证、LinkWAN认证。
 
 ## 简介
 阿里云IoT技术认证，英文全称 Alibaba Cloud IoT Technical Certification（简称**AITC**）是阿里云IoT物联网平台面向合作伙伴产品推出的一种质量认可服务，旨在为客户提供经过平台验证的品质物联网产品及解决方案。
