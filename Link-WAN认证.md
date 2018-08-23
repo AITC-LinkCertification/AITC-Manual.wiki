@@ -18,7 +18,7 @@
 
 <a id="step1"></a>
 ### Step1. 移植适配
-请发送邮件申请移植资料获取
+请发送邮件申请移植资料及自测内容的获取
 ```
 邮件地址：LinkWAN_Certification@list.alibaba-inc.com
 邮件主题：LinkWAN移植申请-xxx公司-xxx型号
