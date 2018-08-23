@@ -22,4 +22,4 @@
 
 [阿里云IoT设备认证介绍](https://files.alicdn.com/tpsservice/233bc095fd41f514cd16ec96bf40cf70.pdf?spm=a2c56.196084.1067565.3.283d25c8ourQdd&file=233bc095fd41f514cd16ec96bf40cf70.pdf)
 
-[Link WAN认证介绍]
+[Link WAN认证介绍](https://files.alicdn.com/tpsservice/c532aa43f416ad1b184e75cdbf52ed54.pdf)
