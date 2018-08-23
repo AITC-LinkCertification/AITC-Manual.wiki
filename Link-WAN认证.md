@@ -1,3 +1,4 @@
+<img src="https://gw.alicdn.com/tfs/TB1f446rGQoBKNjSZJnXXaw9VXa-480-480.png" width=128 height=128 />
 
 **Link WAN认证**是由阿里云IoT技术认证提供，对模组、网关、终端的协议一致性进行验证，从而保证了LoRa节点、网关同Link WAN平台之间的互联互通。
 
