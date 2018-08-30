@@ -6,7 +6,7 @@
 ## 认证分类
 
 #### [1. AliOS Things认证](AliOS-Things认证)
-#### [2. 模组认证](模组认证)
+#### [2. Commercial认证](模组认证)
 #### [3. Link WAN认证](https://github.com/AITC-LinkCertification/AITC-Manual/wiki/Link-WAN%E8%AE%A4%E8%AF%81)
 
 ## 相关介绍
