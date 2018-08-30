@@ -11,7 +11,7 @@
 - 获得AITC证书的的产品将有机会获得天猫、淘宝、阿里云IoT物联网市场线上销售渠道打标推广，而其中的佼佼者则直接进入阿里物联网产品及解决方案重点推荐列表提供给客户的工程项目中优先选用
 ## AITC认证分类
 ### [1. AliOS Things认证](AliOS-Things认证)
-### [2. 模组认证](模组认证)
+### [2. Commercial认证](模组认证)
 ### [3. Link WAN认证](https://github.com/AITC-LinkCertification/AITC-Manual/wiki/Link-WAN%E8%AE%A4%E8%AF%81)
 
 ## 相关介绍
