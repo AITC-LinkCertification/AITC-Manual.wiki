@@ -12,7 +12,7 @@
 ## 三、AITC认证分类
 ### [1. AliOS Things认证](AliOS-Things认证)（含芯片、传感器）
 ### [2. Commercial认证](Commercial认证)（含模组、设备）
-### [3. Link WAN认证](https://github.com/AITC-LinkCertification/AITC-Manual/wiki/Link-WAN%E8%AE%A4%E8%AF%81)
+### [3. Link WAN认证](Link-WAN认证)
 
 ## 四、相关介绍
 [阿里云Link测试认证服务介绍](https://files.alicdn.com/tpsservice/0628d075dab4308885fafd922a9cb649.pdf?spm=a2c56.196084.1067565.1.283d25c8ourQdd&file=0628d075dab4308885fafd922a9cb649.pdf)
