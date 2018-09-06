@@ -14,10 +14,12 @@
 ![](assets/process.png)
 
 <a id="step1"></a>
-### Step1. 文档阅读
-- 阅读设备认证流程，了解认证基本步骤和所需基本条件
-- 阅读认证规范，了解测试内容
-
+### Step1. 移植适配
+请发送邮件申请移植资料及自测内容的获取
+```
+邮件地址：LinkWAN_Certification@list.alibaba-inc.com
+邮件主题：LinkWAN移植申请-xxx公司-xxx型号
+```
 <a id="step2"></a>
 ### Step2. 认证申请
 访问 [IoT测试认证服务](https://certification.aliyun.com)，并申请认证
