@@ -11,7 +11,7 @@
 * [Step5. 认证测试](#step5)
 * [Step6. 颁发证书](#step6)
 
-![](assets/process-model.png)
+![](assets/process.png)
 
 <a id="step1"></a>
 ### Step1. 文档阅读
