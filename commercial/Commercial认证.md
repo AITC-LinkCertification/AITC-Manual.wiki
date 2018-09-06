@@ -15,4 +15,5 @@
 ### [LoRa 模组](LoRa模组认证指导)
 ### [NB-IoT 模组](NB-IoT模组认证指导)
 ## 2. 设备
+### [LoRa 设备](https://github.com/AITC-LinkCertification/AITC-Manual/wiki/LoRa%E8%AE%BE%E5%A4%87)
 
