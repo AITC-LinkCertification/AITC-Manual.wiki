@@ -59,7 +59,7 @@
 
 #### 硬件测试寄样
 1. 下载[硬件测试申请表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8/LoRa-%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8-%E5%85%AC%E5%8F%B8-%E5%9E%8B%E5%8F%B7%E8%A1%A8.docx)，完整填写后以邮件附件形式回复
-2. 硬件测试对样品要求详见[硬件测试样机要求]()
+2. 硬件测试对样品要求详见[硬件测试样机要求](https://files.alicdn.com/tpsservice/95719f13a8505b4fa2cc2ee82bc86681.xlsx)
 3. 硬件测试样品邮寄地址：
     ```
     收件姓名：霍中杰
