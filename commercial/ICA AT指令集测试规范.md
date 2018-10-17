@@ -1,4 +1,4 @@
-[AITC](Home) > [Commercial认证](Commercial认证) > [ICA AT指令集测试规范](ICA AT指令集测试规范)
+[AITC](Home) > [Commercial认证](Commercial认证) > [ICA AT指令集测试规范](ICA_AT指令集测试规范)
 * [1. 适用范围](#1)
 * [2. MQTT AT指令测试规范](#2)
     * [2.1 IMQTTMODE 指令测试](#2.1)
