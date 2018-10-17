@@ -1,3 +1,4 @@
+[AITC](Home) > [Commercial认证](Commercial认证) > [NB-IoT模组认证指导](NB-IoT模组认证指导) > [NB-IoT模组软件测试规范](NB-IoT模组软件测试规范)
 * [1. 使用指导](#1)
 * [2. 功能测试](#2)
     * [2.1 认证连接](#2.1)

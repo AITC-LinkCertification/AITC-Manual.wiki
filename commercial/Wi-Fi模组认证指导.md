@@ -1,3 +1,4 @@
+[AITC](Home) > [Commercial认证](Commercial认证) > [Wi-Fi模组认证指导](Wi-Fi模组认证指导) > [Wi-Fi模组软件测试规范](Wi-Fi模组软件测试规范)
 ## 认证规范
 
 |编号|参考文档|备注|

@@ -1,3 +1,4 @@
+[AITC](Home) > [Commercial认证](Commercial认证) > [Wi-Fi模组认证指导](Wi-Fi模组认证指导)
 * [1.AliOS Things完整性检查](#1)
     * [1.1 检查OS版本](#1.1)
     * [1.2 基础信心核对](#1.2)
