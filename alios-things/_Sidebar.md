@@ -1,25 +1,2 @@
-### [1. AliOS Things 认证简介](AliOS-Things认证)
-
-### [2. AliOS Things 认证流程](AliOS-Things认证流程)
-  * [2.1 移植适配](AliOS-Things认证流程#step1)
-  * [2.2 认证提交](AliOS-Things认证流程#step2)
-  * [2.3 商家自测](AliOS-Things认证流程#step3)
-  * [2.4 硬件邮寄](AliOS-Things认证流程#step4)
-  * [2.5 认证测试](AliOS-Things认证流程#step5)
-  * [2.6 颁发证书](AliOS-Things认证流程#step6)
-
-### [3. AliOS Things 自测指南](Manual.zh)
-  * [3.1 Wi-Fi SoC 类](Manual.zh#chip-wifi-soc)
-  * [3.2 MCU 类](Manual.zh#chip-mcu)
-  * [3.3 Bluetooth Soc 类](Manual.zh#chip-bluetooth-soc)
-  * [3.4 2G/4G/NB-IoT SoC 类](Manual.zh#chip-2g-4g-nbiot-soc)
-  * [3.5 推荐测试环境](Recommend)
-
-### [4. AliOS Things 认证规范](Docs.zh)
-  * [4.1 Kernel 测试规范](Docs-API)
-  * [4.2 通道测试规范](Docs-Channel)
-  * [4.3 FOTA 测试规范](Docs-FOTA)
-  * [4.4 连接测试规范](Docs-Network)
-  * [4.5 uMesh 测试规范](Docs-uMesh)
-  * [4.6 安全测试规范](Docs-Security)
-  * [4.7 本地通信测试规范](Docs-Local)
+<br><br>
+### [阿里云IoT技术认证文档升级，点击前往查阅！](https://dev.iot.aliyun.com/doc/aitc)
